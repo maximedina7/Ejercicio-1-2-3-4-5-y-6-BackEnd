@@ -1,22 +1,21 @@
-// Archivo: Producto.java
 package ejercicio6;
 
-public abstract class Producto {
+public class Producto {
     protected int id;
     protected String nombre;
     protected String descripcion;
     protected Categoria categoria;
 
-    // Getters y Setters
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    public Producto(int id, String nombre, String descripcion, Categoria categoria) {
+        this.id = id;
+        this.nombre = nombre;
+        this.descripcion = descripcion;
+        this.categoria = categoria;
+    }
 
-    public String getNombre() { return nombre; }
-    public void setNombre(String nombre) { this.nombre = nombre; }
-
-    public String getDescripcion() { return descripcion; }
-    public void setDescripcion(String descripcion) { this.descripcion = descripcion; }
-
-    public Categoria getCategoria() { return categoria; }
-    public void setCategoria(Categoria categoria) { this.categoria = categoria; }
+    @Override
+    public String toString() {
+        return "Producto{id=" + id + ", nombre='" + nombre + "', descripcion='" + descripcion +
+                "', categoria=" + (categoria != null ? categoria.getNombre() : "Sin categoría") + "}";
+    }
 }

@@ -1,26 +1,23 @@
-// Archivo: MovimientoInventario.java
 package ejercicio6;
 
 public class MovimientoInventario {
     private int id;
     private String fecha;
-    private String tipoMovimiento; // entrada o salida
+    private String tipoMovimiento;
     private int cantidad;
     private Producto producto;
 
-    // Getters y Setters
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    public MovimientoInventario(int id, String fecha, String tipoMovimiento, int cantidad, Producto producto) {
+        this.id = id;
+        this.fecha = fecha;
+        this.tipoMovimiento = tipoMovimiento;
+        this.cantidad = cantidad;
+        this.producto = producto;
+    }
 
-    public String getFecha() { return fecha; }
-    public void setFecha(String fecha) { this.fecha = fecha; }
-
-    public String getTipoMovimiento() { return tipoMovimiento; }
-    public void setTipoMovimiento(String tipoMovimiento) { this.tipoMovimiento = tipoMovimiento; }
-
-    public int getCantidad() { return cantidad; }
-    public void setCantidad(int cantidad) { this.cantidad = cantidad; }
-
-    public Producto getProducto() { return producto; }
-    public void setProducto(Producto producto) { this.producto = producto; }
+    @Override
+    public String toString() {
+        return "Movimiento{id=" + id + ", fecha='" + fecha + "', tipo='" + tipoMovimiento +
+                "', cantidad=" + cantidad + ", producto=" + producto + "}";
+    }
 }

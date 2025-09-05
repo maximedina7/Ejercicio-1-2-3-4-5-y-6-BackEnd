@@ -1,13 +1,19 @@
-// Archivo: ProductoElectronico.java
 package ejercicio6;
 
 public class ProductoElectronico extends Producto {
     private String serialNumber;
-    private int garantia; // en meses
+    private int garantiaMeses;
 
-    public String getSerialNumber() { return serialNumber; }
-    public void setSerialNumber(String serialNumber) { this.serialNumber = serialNumber; }
+    public ProductoElectronico(int id, String nombre, String descripcion, Categoria categoria,
+                               String serialNumber, int garantiaMeses) {
+        super(id, nombre, descripcion, categoria);
+        this.serialNumber = serialNumber;
+        this.garantiaMeses = garantiaMeses;
+    }
 
-    public int getGarantia() { return garantia; }
-    public void setGarantia(int garantia) { this.garantia = garantia; }
+    @Override
+    public String toString() {
+        return super.toString() + " -> Electronico{serial='" + serialNumber +
+                "', garantia=" + garantiaMeses + " meses}";
+    }
 }

@@ -1,9 +1,15 @@
-// Archivo: ProductoPerecedero.java
 package ejercicio6;
 
 public class ProductoPerecedero extends Producto {
     private String fechaCaducidad;
 
-    public String getFechaCaducidad() { return fechaCaducidad; }
-    public void setFechaCaducidad(String fechaCaducidad) { this.fechaCaducidad = fechaCaducidad; }
+    public ProductoPerecedero(int id, String nombre, String descripcion, Categoria categoria, String fechaCaducidad) {
+        super(id, nombre, descripcion, categoria);
+        this.fechaCaducidad = fechaCaducidad;
+    }
+
+    @Override
+    public String toString() {
+        return super.toString() + " -> Perecedero{fechaCaducidad='" + fechaCaducidad + "'}";
+    }
 }

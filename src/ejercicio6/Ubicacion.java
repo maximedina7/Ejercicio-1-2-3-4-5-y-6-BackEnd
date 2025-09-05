@@ -1,4 +1,3 @@
-// Archivo: Ubicacion.java
 package ejercicio6;
 
 public class Ubicacion {
@@ -6,13 +5,15 @@ public class Ubicacion {
     private String nombrePasillo;
     private int numeroEstanteria;
 
-    // Getters y Setters
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    public Ubicacion(int id, String nombrePasillo, int numeroEstanteria) {
+        this.id = id;
+        this.nombrePasillo = nombrePasillo;
+        this.numeroEstanteria = numeroEstanteria;
+    }
 
-    public String getNombrePasillo() { return nombrePasillo; }
-    public void setNombrePasillo(String nombrePasillo) { this.nombrePasillo = nombrePasillo; }
-
-    public int getNumeroEstanteria() { return numeroEstanteria; }
-    public void setNumeroEstanteria(int numeroEstanteria) { this.numeroEstanteria = numeroEstanteria; }
+    @Override
+    public String toString() {
+        return "Ubicacion{id=" + id + ", pasillo='" + nombrePasillo +
+                "', estanteria=" + numeroEstanteria + "}";
+    }
 }

@@ -1,4 +1,3 @@
-// Archivo: Inventario.java
 package ejercicio6;
 
 public class Inventario {
@@ -7,16 +6,16 @@ public class Inventario {
     private int cantidad;
     private String fechaUltimaActualizacion;
 
-    // Getters y Setters
-    public Producto getProducto() { return producto; }
-    public void setProducto(Producto producto) { this.producto = producto; }
+    public Inventario(Producto producto, Ubicacion ubicacion, int cantidad, String fechaUltimaActualizacion) {
+        this.producto = producto;
+        this.ubicacion = ubicacion;
+        this.cantidad = cantidad;
+        this.fechaUltimaActualizacion = fechaUltimaActualizacion;
+    }
 
-    public Ubicacion getUbicacion() { return ubicacion; }
-    public void setUbicacion(Ubicacion ubicacion) { this.ubicacion = ubicacion; }
-
-    public int getCantidad() { return cantidad; }
-    public void setCantidad(int cantidad) { this.cantidad = cantidad; }
-
-    public String getFechaUltimaActualizacion() { return fechaUltimaActualizacion; }
-    public void setFechaUltimaActualizacion(String fechaUltimaActualizacion) { this.fechaUltimaActualizacion = fechaUltimaActualizacion; }
+    @Override
+    public String toString() {
+        return "Inventario{producto=" + producto + ", ubicacion=" + ubicacion +
+                ", cantidad=" + cantidad + ", fechaUltimaActualizacion='" + fechaUltimaActualizacion + "'}";
+    }
 }
